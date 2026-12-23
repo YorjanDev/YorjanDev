@@ -9,7 +9,7 @@ Computer Science student from Venezuela. I build software, automation tooling, a
 
 ## Pinned Projects
 - **[vlag-showcase](https://github.com/YorjanDev/vlag-showcase)** — Personal copy of a university group restaurant order and billing system (Java Swing, MariaDB, MVC, reproducible `database/restaurantecomandas.sql`, externalized config).
-- **[desktop-qa-automation](https://github.com/YorjanDev/automation-tool)** — Modular Python desktop QA and screenshot/input automation toolkit with `pytest` checks and explicit X11/Wayland notes.
+- **[desktop-tool-automation](https://github.com/YorjanDev/automation-tool)** — Modular Python desktop QA and screenshot/input automation toolkit with `pytest` checks and explicit X11/Wayland notes.
 - **[linux-Yorkofiles](https://github.com/YorjanDev/linux-Yorkofiles)** — Sanitized dotfiles and tuning notes covering Niri, Material Shell, Neovim, Zed, `zsh`, `zramswap` troubleshooting, and HomeLab notes.
 
 ## Contact
