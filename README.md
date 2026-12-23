@@ -3,7 +3,7 @@
 Computer Science student from Venezuela. I build software, automation tooling, and reproducible Linux environments directly on **Ubuntu 26.04.1 LTS**, focusing on clear boundaries, local verification, and honest documentation.
 
 ## What I Work On
-- **Desktop & Backend:** Java (Swing, MVC), MariaDB / SQL, and desktop QA automation in Python (`OpenCV`, `mss`, `pynput`).
+- **Desktop & Backend:** Java (Swing, MVC), MariaDB / SQL, and desktop tool automation in Python (`OpenCV`, `mss`, `pynput`).
 - **Linux & Wayland Workflow:** Ubuntu 26.04.1 LTS, Niri with Material Shell, Neovim, Zed, `zsh`, `systemd` tuning (`cpupower`, `zramswap`, `fstrim`), SSH keys, and private networking via Tailscale.
 - **Engineering Habits:** Git/GitHub, scoped requirements, local `.AGENTS` context files for OpenCode, and incremental commits.
 
